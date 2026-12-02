@@ -14,10 +14,6 @@
 
 </div>
 
----
-
-## `01 // PLAYER PROFILE`
-
 Hello, World! 👋
 
 I'm **The Silent Engineer**, an imaginative developer who enjoys exploring AI and using it as a creative tool.
