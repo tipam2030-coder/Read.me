@@ -14,7 +14,7 @@
 
 </div>
 
-Hello, World! 👋
+Hello, World! 
 
 I'm **The Silent Engineer**, an imaginative developer who enjoys exploring AI and using it as a creative tool.
 
@@ -22,13 +22,12 @@ I constantly come up with new ideas and enjoy turning them into applications, ga
 
 I build because I enjoy creating, learning, and discovering what's possible with technology.
 
-- 🤖 Interested in AI and AI-assisted development.
-- 🎮 Creating game applications and interactive experiences.
-- 🌐 Building websites and experimenting with web technologies.
-- 💡 Always generating new concepts and ideas.
-- ⚙️ Learning, experimenting, and improving through development.
+- Interested in AI and AI-assisted development.
+- Creating game applications and interactive experiences.
+- Building websites and experimenting with web technologies.
+- Always generating new concepts and ideas.
+- Learning, experimenting, and improving through development.
 
-## `02 // ATTRIBUTE MATRIX`
 
 | ATTRIBUTE | LEVEL |
 |:---|:---|
