@@ -5,8 +5,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:16090D,50:8B0000,100:DC143C&height=3" width="100%"/>
 
-# 🔴 THE SILENT ENGINEER
-
 ### `AI-ASSISTED CREATIVE DEVELOPER`
 
 *“A quiet mind. A thousand ideas. A world of things to build.”*
