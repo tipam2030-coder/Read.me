@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2800&pause=900&color=DC143C&center=true&vCenter=true&width=800&lines=THE+SILENT+ENGINEER;IMAGINE.+BUILD.+EVOLVE.;IDEAS+INTO+REALITY." alt="The Silent Engineer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2800&pause=900&color=DC143C&center=true&vCenter=true&width=800&lines=THE+SILENT+ENGINEER;" alt="The Silent Engineer"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:16090D,50:8B0000,100:DC143C&height=3" width="100%"/>
 
