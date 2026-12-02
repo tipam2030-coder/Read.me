@@ -59,7 +59,7 @@ I build because I enjoy creating, learning, and discovering what's possible with
 </div>
 
 
-## `04 // CURRENT QUESTS`
+## CURRENT QUESTS`
 
 - [ ] Develop new game concepts.
 - [ ] Build creative applications.
@@ -68,9 +68,12 @@ I build because I enjoy creating, learning, and discovering what's possible with
 - [ ] Experiment with new technologies.
 - [ ] Turn ideas into working projects.
 
-<b> PROJECT ARCHIVE`
+
 
 <div align="right">
+
+
+## PROJECT ARCHIVE
 
 | GAME SLOT | CATEGORY | STATUS |
 |:---:|:---|:---|
@@ -83,31 +86,10 @@ I build because I enjoy creating, learning, and discovering what's possible with
 
 > Some repositories remain private during development to help protect my original projects and ideas. I share selected work publicly when I choose.
 
-## `07 // SECRET LEVEL`
-
-<div align="center">
-
-```text
-╔══════════════════════════════════════╗
-║           SYSTEM MESSAGE             ║
-╠══════════════════════════════════════╣
-║                                      ║
-║   Not every idea needs an audience.  ║
-║   Some ideas need time to become     ║
-║   something extraordinary.           ║
-║                                      ║
-║   [ THINK ] [ CREATE ] [ EVOLVE ]    ║
-║                                      ║
-╚══════════════════════════════════════╝
-```
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=16&duration=2500&pause=1000&color=DC143C&center=true&vCenter=true&width=500&lines=No+noise.+Just+progress.;Ideas+are+the+beginning.;Keep+building." alt="Animated message"/>
 
 ### `THE NEXT IDEA IS LOADING...`
-
-**THE SILENT ENGINEER**
-
-*Imagine. Experiment. Build. Evolve.*
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:DC143C,50:8B0000,100:16090D&height=3" width="100%"/>
 
