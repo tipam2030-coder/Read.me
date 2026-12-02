@@ -28,6 +28,23 @@ I build because I enjoy creating, learning, and discovering what's possible with
 - Always generating new concepts and ideas.
 - Learning, experimenting, and improving through development.
 
+ <div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tipam2030-coder&show_icons=true&hide_border=true&bg_color=16090D&title_color=DC143C&text_color=FFFFFF&icon_color=DC143C"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tipam2030-coder&layout=compact&hide_border=true&bg_color=16090D&title_color=DC143C&text_color=FFFFFF"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=tipam2030-coder&hide_border=true&background=16090D&ring=DC143C&fire=FF0000&currStreakLabel=DC143C&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=tipam2030-coder&style=for-the-badge&color=8B0000&label=PROFILE+VISITORS"/>
+
+</div>
+ 
+
 <div align="right">
 
 | ATTRIBUTE | LEVEL |
@@ -41,14 +58,6 @@ I build because I enjoy creating, learning, and discovering what's possible with
 
 </div>
 
-
-## `03 // TECH INVENTORY`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js,linux,git,github&theme=dark" alt="Technology icons"/>
-
-</div>
 
 ## `04 // CURRENT QUESTS`
 
@@ -73,24 +82,6 @@ I build because I enjoy creating, learning, and discovering what's possible with
 </div>
 
 > Some repositories remain private during development to help protect my original projects and ideas. I share selected work publicly when I choose.
-
-## `06 // GITHUB STATISTICS`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tipam2030-coder&show_icons=true&hide_border=true&bg_color=16090D&title_color=DC143C&text_color=FFFFFF&icon_color=DC143C"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tipam2030-coder&layout=compact&hide_border=true&bg_color=16090D&title_color=DC143C&text_color=FFFFFF"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=tipam2030-coder&hide_border=true&background=16090D&ring=DC143C&fire=FF0000&currStreakLabel=DC143C&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"/>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=tipam2030-coder&style=for-the-badge&color=8B0000&label=PROFILE+VISITORS"/>
-
-</div>
 
 ## `07 // SECRET LEVEL`
 
@@ -119,5 +110,11 @@ I build because I enjoy creating, learning, and discovering what's possible with
 *Imagine. Experiment. Build. Evolve.*
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:DC143C,50:8B0000,100:16090D&height=3" width="100%"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js,linux,git,github&theme=dark" alt="Technology icons"/>
 
 </div>
