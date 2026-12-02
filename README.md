@@ -81,17 +81,17 @@ I build because I enjoy creating, learning, and discovering what's possible with
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=16090D&title_color=DC143C&text_color=FFFFFF&icon_color=DC143C"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tipam2030-coder&show_icons=true&hide_border=true&bg_color=16090D&title_color=DC143C&text_color=FFFFFF&icon_color=DC143C"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=16090D&title_color=DC143C&text_color=FFFFFF"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=16090D&ring=DC143C&fire=FF0000&currStreakLabel=DC143C&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tipam2030-coder&layout=compact&hide_border=true&bg_color=16090D&title_color=DC143C&text_color=FFFFFF"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=8B0000&label=PROFILE+VISITORS"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=tipam2030-coder&hide_border=true&background=16090D&ring=DC143C&fire=FF0000&currStreakLabel=DC143C&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"/>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=tipam2030-coder&style=for-the-badge&color=8B0000&label=PROFILE+VISITORS"/>
 
 </div>
 
