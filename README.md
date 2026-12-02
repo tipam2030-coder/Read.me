@@ -39,6 +39,9 @@ I build because I enjoy creating, learning, and discovering what's possible with
 | 🌐 Web Development | IN PROGRESS |
 | 💡 Creativity | UNLIMITED |
 
+</div>
+
+
 ## `03 // TECH INVENTORY`
 
 <div align="center">
