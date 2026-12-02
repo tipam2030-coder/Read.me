@@ -68,9 +68,9 @@ I build because I enjoy creating, learning, and discovering what's possible with
 - [ ] Experiment with new technologies.
 - [ ] Turn ideas into working projects.
 
-## `05 // PROJECT ARCHIVE`
+<b> PROJECT ARCHIVE`
 
-<div align="center">
+<div align="right">
 
 | GAME SLOT | CATEGORY | STATUS |
 |:---:|:---|:---|
