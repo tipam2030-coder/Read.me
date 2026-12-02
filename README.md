@@ -86,7 +86,7 @@ I build because I enjoy creating, learning, and discovering what's possible with
 
 </div>
 
-<div> align="center">
+<div align="center">
 
 > Some repositories remain private during development to help protect my original projects and ideas. I share selected work publicly when I choose.
 
