@@ -28,6 +28,7 @@ I build because I enjoy creating, learning, and discovering what's possible with
 - Always generating new concepts and ideas.
 - Learning, experimenting, and improving through development.
 
+<div align="center">
 
 | ATTRIBUTE | LEVEL |
 |:---|:---|
