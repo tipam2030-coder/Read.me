@@ -28,6 +28,8 @@ I build because I enjoy creating, learning, and discovering what's possible with
 - Always generating new concepts and ideas.
 - Learning, experimenting, and improving through development.
 
+
+
  <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tipam2030-coder&show_icons=true&hide_border=true&bg_color=16090D&title_color=DC143C&text_color=FFFFFF&icon_color=DC143C"/>
@@ -84,12 +86,18 @@ I build because I enjoy creating, learning, and discovering what's possible with
 
 </div>
 
+<div> align="center">
+
 > Some repositories remain private during development to help protect my original projects and ideas. I share selected work publicly when I choose.
 
+</div>
+
+<div align="right">
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=16&duration=2500&pause=1000&color=DC143C&center=true&vCenter=true&width=500&lines=No+noise.+Just+progress.;Ideas+are+the+beginning.;Keep+building." alt="Animated message"/>
 
-### `THE NEXT IDEA IS LOADING...`
+</div>
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:DC143C,50:8B0000,100:16090D&height=3" width="100%"/>
 
@@ -97,6 +105,6 @@ I build because I enjoy creating, learning, and discovering what's possible with
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js,linux,git,github&theme=dark" alt="Technology icons"/>
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js&theme=dark" alt="Technology icons"/>
 
 </div>
